@@ -930,7 +930,7 @@ const BOTM={
  composite:"/img/book-memories-of-mk-ultra-composite.webp",
  poster:"/img/memories-of-mk-ultra-trailer-poster.jpg",
  video:"/video/memories-of-mk-ultra-trailer.mp4",
- url:"https://www.amazon.com/Memories-MK-Ultra-Discovery-Darkness-Deliverance/dp/1963844262",
+ url:"https://www.amazon.com/dp/B0GX34W9FD",
  blurb:"Inspired by the author’s actual experiences, <em>Memories of MK-ULTRA</em> follows three siblings caught up in a covert CIA program as children, and the memories that took a lifetime to surface. The first book of a trilogy."
 };
 const HCAR=[
@@ -1101,11 +1101,14 @@ const app=document.getElementById('app');let counts=null,last='';const mx=(a,b)=
      so one browser identity can like an item only once (the security rules enforce this). Unliking deletes it and does -1.
    If Firebase cannot load, the site falls back to the Netlify counter (/api/views). */
 const FB_CFG={apiKey:"AIzaSyAPHI00JHNO0_z4MMoybWBKkTEG5WZNXJI",authDomain:"millionstory.firebaseapp.com",projectId:"millionstory",storageBucket:"millionstory.firebasestorage.app",messagingSenderId:"332319121272",appId:"1:332319121272:web:edb2743ba704158425b28d",measurementId:"G-WR45XP3P7D"};
-let fbLive=false,fbLikes=null;
+let fbLive=false,fbLikes=null,legacy={},fbCounts=null;
+/* Counts recorded on the Netlify counter BEFORE Firebase was connected (real views/likes) stay in the totals:
+   shown number = base in code + Netlify counts (frozen history) + Firebase counts (everything new). */
+const sumC=(a,b)=>{const o=Object.assign({},a);Object.keys(b||{}).forEach(k=>{o[k]=(o[k]||0)+(Number(b[k])||0)});return o};
 const fbP=FB_CFG.projectId?(async()=>{try{
  const B='https://www.gstatic.com/firebasejs/13.4.0/',[a,f,au]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-firestore.js'),import(B+'firebase-auth.js')]);
  const app=a.initializeApp(FB_CFG),db=f.getFirestore(app),ref=f.doc(db,'site','counts');
- f.onSnapshot(ref,sn=>{fbLive=true;counts=Object.assign({},(sn.data()||{}).counts||{});paint()},e=>{fbLive=false;console.warn('Firebase read failed, using Netlify counter',e);pull()});
+ f.onSnapshot(ref,sn=>{fbLive=true;fbCounts=Object.assign({},(sn.data()||{}).counts||{});counts=sumC(legacy,fbCounts);paint()},e=>{fbLive=false;console.warn('Firebase read failed, using Netlify counter',e);pull()});
  let uid=null;
  try{const auth=au.getAuth(app);await auth.authStateReady();uid=auth.currentUser?auth.currentUser.uid:(await au.signInAnonymously(auth)).user.uid}catch(e){console.warn('Anonymous sign-in failed (enable Anonymous in Firebase Authentication). Likes need it.',e)}
  if(uid)f.onSnapshot(f.query(f.collection(db,'likes'),f.where('uid','==',uid)),sn=>{const m={};sn.forEach(d=>{const k=(d.data()||{}).item;if(k)m[k]=1});fbLikes=m;paintLikes()},e=>console.warn('Could not read your likes',e));
@@ -1116,6 +1119,7 @@ const fbP=FB_CFG.projectId?(async()=>{try{
 const netBump=k=>fetch('/api/views?slug='+encodeURIComponent(k),{method:'POST'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(j=>{counts=counts||{};counts[k]=Math.max(counts[k]||0,j.views);paint()}).catch(e=>console.warn('Counter save failed for',k,e));
 const bump=k=>fbP.then(f=>f?f.bump(k).catch(e=>console.warn('Firebase write failed for',k,e)):netBump(k));
 fbP.then(f=>{if(!f)pull()});
+fetch('/api/views').then(r=>r.ok?r.json():null).then(j=>{if(j){legacy=j;if(fbLive&&fbCounts){counts=sumC(legacy,fbCounts);paint()}}}).catch(()=>{});
 const VBASE={'notes-from-a-reader':12092,'care-for-slower-reading':13669,'the-rise-of-the-book-club':14136,'what-makes-a-story-last':18056};
 const LBASE={};FEATURES.forEach(f=>{VBASE['feature-'+f.slug]=f.views;LBASE['feature-'+f.slug]=f.likes});AUTH.forEach(a=>{VBASE['author-'+a.slug]=a.views;LBASE['author-'+a.slug]=a.likes});
 const LK=()=>{if(fbLikes)return fbLikes;try{return JSON.parse(localStorage.getItem('ms_likes')||'{}')}catch(e){return {}}};
