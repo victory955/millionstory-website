@@ -7,6 +7,12 @@
 # /about, /for-authors, /contact etc. work on direct visits and refreshes.
 # Functions (/.netlify/functions/* and /api/views) are matched before this rule.
 [[redirects]]
+  from = "/api/views"
+  to = "/.netlify/functions/views"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

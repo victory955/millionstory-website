@@ -7,9 +7,6 @@
     <loc>https://millionstory.com/books</loc>
   </url>
   <url>
-    <loc>https://millionstory.com/conversations</loc>
-  </url>
-  <url>
     <loc>https://millionstory.com/articles</loc>
   </url>
   <url>
@@ -28,10 +25,10 @@
     <loc>https://millionstory.com/featured-authors</loc>
   </url>
   <url>
-    <loc>https://millionstory.com/feature/george-kerpi</loc>
+    <loc>https://millionstory.com/featured-author/alex-finlay-the-anniversary</loc>
   </url>
   <url>
-    <loc>https://millionstory.com/featured-author/alex-finlay-the-anniversary</loc>
+    <loc>https://millionstory.com/featured-author/mike-mclaughlin-the-war-youve-always-wanted</loc>
   </url>
   <url>
     <loc>https://millionstory.com/featured-author/karin-slaughter-last-breath</loc>
@@ -350,5 +347,8 @@
   </url>
   <url>
     <loc>https://millionstory.com/book/75</loc>
+  </url>
+  <url>
+    <loc>https://millionstory.com/book/76</loc>
   </url>
 </urlset>
