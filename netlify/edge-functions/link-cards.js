@@ -10,6 +10,10 @@ const SITE = "https://millionstory.com";
 
 // slug -> [title, description]
 const FEATURES = {
+ "robert-r-heath-growing-up-army": [
+  "He Was Told He Wasn’t “College Material.” Decades Later, He Uncovered His Father’s Silent WWII Past and Preserved a Nine-Sibling Army Odyssey",
+  "For Robert R. Heath, known in his family as “Brat #3,” home was a suitcase, eight siblings, and a new continent every few years."
+ ],
  "kelli-christina-in-good-faith": [
   "She Was Told to Lie to a Judge to Keep Her $100K. Instead, She Lost Everything and Wrote In Good Faith",
   "Kelli Christina refused to perjure herself, lost her income and her home, and turned an eight-year legal war into a book about integrity."
