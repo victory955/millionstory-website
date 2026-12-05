@@ -14,6 +14,30 @@ const FEATURES = {
   "He Was Told He Wasn’t “College Material.” Decades Later, He Uncovered His Father’s Silent WWII Past and Preserved a Nine-Sibling Army Odyssey",
   "For Robert R. Heath, known in his family as “Brat #3,” home was a suitcase, eight siblings, and a new continent every few years."
  ],
+ "a-nobody-london-doesnt-believe-in-superheroes": [
+  "Why an Anonymous London Author Refuses to Put His Name on His Book—And Why It Will Make You Rethink Every Stranger You Pass",
+  "The author of London Doesn’t Believe in Superheroes hides behind the name A. Nobody to ask what happens when ordinary people do the right thing without wanting credit."
+ ],
+ "bill-yarborough-memories-of-mk-ultra": [
+  "Why a Retired Financial Executive Wrote a CIA Thriller to Unlock His Own Buried Childhood—And Healed His Family in the Process",
+  "Bill Yarborough spent decades haunted by fears he couldn’t explain. Writing a Cold War thriller unlocked the buried memories behind them."
+ ],
+ "jeannie-roberts-cherishing-him": [
+  "What Happens When the ‘Strong One’ Finally Drops His Guard? A Story About a Guarded Protector, a Forensic Nurse, and a Christmas That Changes Everything",
+  "What happens when the person who spent his entire life saving everyone else finally needs someone to save him?"
+ ],
+ "michelle-scoville-picturing-grief": [
+  "When Words Fail After Loss: How One Widow Turned Unspeakable Grief Into a Visual Lifeline",
+  "After losing her husband of forty years, a lifelong communicator found that words no longer fit—so she turned to images."
+ ],
+ "dewey-reynolds-stuart-duffelmeyer-and-the-masters-of-plagues": [
+  "He Was Bullied So Relentlessly as a Child He Forgot His Own Name—Decades Later, He Wrote a Fantasy Novel to Settle the Score With Empathy",
+  "Dewey B. Reynolds turned childhood cruelty into a fantasy novel about restraint, karma, and the quietest kid in the room."
+ ],
+ "monde-qhobosheane-spades": [
+  "From the Boardroom to the Kitchen Table: What a Game of Spades Taught a CEO About Marriage, Leadership and Faith",
+  "Teaching his wife to play Spades exposed a blind spot no boardroom ever had—and became a 68-page book about trust, listening, and leading with humility."
+ ],
  "kelli-christina-in-good-faith": [
   "She Was Told to Lie to a Judge to Keep Her $100K. Instead, She Lost Everything and Wrote In Good Faith",
   "Kelli Christina refused to perjure herself, lost her income and her home, and turned an eight-year legal war into a book about integrity."
@@ -133,7 +157,9 @@ const FEATURES = {
  "mike-mclaughlin-the-war-youve-always-wanted": [
   "Mike McLaughlin",
   "Boston author Mike McLaughlin on his Vietnam novel The War You’ve Always Wanted, a combat correspondent, and a father’s box of war keepsakes."
- ]
+ ],
+ "mike-mclaughlin-the-war-youve-always-wanted-christmas": ["What Happens When the Men Who Survived War Won’t Open the Box? Inside Mike McLaughlin’s Gritty Vietnam Novel The War You’ve Always Wanted", "Boston writer Mike McLaughlin turns a locked box of family keepsakes into a gritty Vietnam novel about what veterans can’t say to their children."],
+ "moshea-twenty-five": ["What Happens When You’re Forced to Grow Up Before You’re Ready? Inside the Raw Fantasy Novel Twenty Five", "Independent author Moshea turns the lone-alpha werewolf myth inside out to ask what traumatized children really need to survive."],
 };
 const ARTICLES = {
  "notes-from-a-reader": [
