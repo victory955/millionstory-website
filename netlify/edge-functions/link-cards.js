@@ -160,6 +160,8 @@ const FEATURES = {
  ],
  "mike-mclaughlin-the-war-youve-always-wanted-christmas": ["What Happens When the Men Who Survived War Won’t Open the Box? Inside Mike McLaughlin’s Gritty Vietnam Novel The War You’ve Always Wanted", "Boston writer Mike McLaughlin turns a locked box of family keepsakes into a gritty Vietnam novel about what veterans can’t say to their children."],
  "moshea-twenty-five": ["What Happens When You’re Forced to Grow Up Before You’re Ready? Inside the Raw Fantasy Novel Twenty Five", "Independent author Moshea turns the lone-alpha werewolf myth inside out to ask what traumatized children really need to survive."],
+ "colin-edwards-custodian-integration-phase": ["When Will It Begin? Colin Edwards on AI, Greed and the Future We Are Already Living In", "Colin Edwards on Custodian: Integration Phase, a sci-fi thriller about autonomous AI, greed and why the warning signs about technology are already here."],
+ "evgueniy-todorov-odins-baked-goods": ["Odin Baked the Universe: Evgueniy Todorov on Retelling Norse Myths Through the Art of Baking", "Evgueniy Todorov on Odin’s Baked Goods, the humorous four-book series that retells Norse myths and Viking sagas through the craft of baking."],
 };
 const ARTICLES = {
  "notes-from-a-reader": [
