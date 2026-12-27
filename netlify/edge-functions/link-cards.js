@@ -162,6 +162,7 @@ const FEATURES = {
  "moshea-twenty-five": ["What Happens When You’re Forced to Grow Up Before You’re Ready? Inside the Raw Fantasy Novel Twenty Five", "Independent author Moshea turns the lone-alpha werewolf myth inside out to ask what traumatized children really need to survive."],
  "colin-edwards-custodian-integration-phase": ["When Will It Begin? Colin Edwards on AI, Greed and the Future We Are Already Living In", "Colin Edwards on Custodian: Integration Phase, a sci-fi thriller about autonomous AI, greed and why the warning signs about technology are already here."],
  "evgueniy-todorov-odins-baked-goods": ["Odin Baked the Universe: Evgueniy Todorov on Retelling Norse Myths Through the Art of Baking", "Evgueniy Todorov on Odin’s Baked Goods, the humorous four-book series that retells Norse myths and Viking sagas through the craft of baking."],
+ "roger-a-woody-pentagon-9-11": ["The Scars That Never Made It Into the Official Report: Roger A. Woody on the Pentagon, Moral Injury and Coming Home", "Roger A. Woody on Pentagon 9/11: Scars You Can’t See, a memoir of moral injury, the Pentagon recovery effort after September 11 and what it means to come home."],
 };
 const ARTICLES = {
  "notes-from-a-reader": [
